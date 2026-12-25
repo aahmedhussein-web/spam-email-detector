@@ -9,6 +9,4 @@ A machine learning web app that detects spam emails.
 
 ![Model comparison](model_comparison.png)
 
-## Run locally
-pip install -r requirements.txt
-streamlit run app.py
+
